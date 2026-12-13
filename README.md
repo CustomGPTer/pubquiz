@@ -12,14 +12,50 @@
 
 Pub Quiz has 52,698 questions with picture and music rounds, a Joker and a chalkboard after every round. Play solo, take on the pub regulars, link phones over Wi-Fi, a hotspot or Bluetooth (friends without the app join in a browser), or run your own quiz night in Quizmaster mode with printable sheets and a TV screen.
 
-- 52,698 questions across general knowledge, British culture, history, geography, science, sport, film and TV, music, food and drink, arts and words
-- Picture rounds (flags, outlines, landmarks, emoji) and music rounds played by the app, with multiple choice, typed, true or false and closest-number questions
-- Classic eight-round quiz with a Joker, Tonight's Quiz, quick fire, Sudden Death, Higher or Lower and the Category Wheel
-- Eight pub regulars to play against, Pub League and Beat the Hunter
-- Play with friends on the same Wi-Fi, a hotspot or Bluetooth; friends without the app join in their browser
-- Quizmaster mode for real quiz nights: your own rounds and questions, printable sheets, a TV screen and marking
-- Achievements, a result card to share and a Question of the Day widget
-- Local play only: the app links phones in the same room and never connects to the internet. No adverts, no tracking, no account
+### The questions
+
+- **52,698 questions:** General knowledge, British culture, history, geography, science and nature, sport, film and TV, music, food and drink, arts and literature, and words.
+- **Checked facts:** Hand-written questions, plus facts drawn from open data that only go in when two separate sources agree.
+- **Picture rounds:** Flags, country outlines, famous landmarks and emoji puzzles, all drawn by the app.
+- **Music rounds:** Name the tune: out-of-copyright melodies played by the app's own instrument, plus music trivia.
+- **Typed or choices:** Multiple choice, typed answers marked kindly for small spelling slips, true or false, and closest-number questions.
+- **No repeats:** Questions you've seen are kept back until the pool runs out, and difficulty learns from how you actually do.
+
+### Ways to play
+
+- **Classic Pub Quiz:** Eight themed rounds, a Joker for double points and a closest-wins tie-breaker.
+- **Tonight's Quiz:** Ten questions a day, the same for everyone.
+- **Quick fire, true or false, closest wins:** Plus Sudden Death, Higher or Lower and the Category Wheel.
+- **The pub regulars:** Big Dave, Sandra, Old Bert, Professor Maggie, Quiz Machine Kev and more, each with their own strong subjects, speed and things to say.
+- **Pub League:** A season of quiz nights against the regulars, with a league table.
+- **Beat the Hunter:** Bank what you can in a minute, then race the Hunter down the board.
+
+### Play with friends
+
+- **Pub session, teams or head to head:** Up to 8 phones, plus 30 more in a browser. Teams lock in one answer for the table.
+- **Wi-Fi, hotspot or Bluetooth:** Join on the same Wi-Fi, on a hotspot made just for the game, or over Bluetooth. No internet needed.
+- **Friends without the app:** They scan the QR code and play in their phone's browser, iPhones too, or download the app from the same page.
+- **Send the app:** Pass the app to a friend's Android phone by Bluetooth or Quick Share.
+- **Pass the phone:** Up to eight players on one phone, with no peeking.
+- **Fair play:** The host phone keeps the answers, so nobody can see them before the reveal.
+
+### Quizmaster mode
+
+- **Plan the night:** Ready-made line-ups or your own rounds, with subjects, timers, typed or choices, and tunes.
+- **Your own questions:** Write them in the app, import a spreadsheet, or share a quiz pack with another quizmaster.
+- **Printable sheets:** Your question and answer sheet, answer sheets for teams and a picture round handout, to print or save as PDF.
+- **The big screen:** Open the TV page on a smart TV or laptop, or cast your phone, for the question, the clock and the scores.
+- **Marking:** See every team's answer as it arrives, tick or cross any answer, and score teams on paper by hand.
+- **Quizmaster voice:** Questions read out in a British voice by the phone's own text-to-speech, without the internet.
+
+### Everything else
+
+- **Stats and achievements:** Accuracy by subject, streaks, best scores and 33 achievements to earn.
+- **Share your result:** A result card to send to friends.
+- **Question of the Day:** A home-screen widget with a new question every day. Tap to see the answer.
+- **Report a question:** Flag any question you think is wrong. It won't come up again.
+- **Family mode:** Leaves out grown-up topics.
+- **Made to be easy to use:** Bigger text options, effects you can turn down or off, and vibration you can switch off.
 
 ## Download the Pub Quiz APK
 
