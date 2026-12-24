@@ -10,11 +10,11 @@
 
 ## About Pub Quiz
 
-Pub Quiz has 52,698 questions with picture and music rounds, a Joker and a chalkboard after every round. Play solo, take on the pub regulars, link phones over Wi-Fi, a hotspot or Bluetooth (friends without the app join in a browser), or run your own quiz night in Quizmaster mode with printable sheets and a TV screen.
+Pub Quiz has 52,669 questions with picture and music rounds, a Joker and a chalkboard after every round. Play solo, take on the pub regulars, link phones over Wi-Fi, a hotspot or Bluetooth (friends without the app join in a browser), or run your own quiz night in Quizmaster mode with printable sheets and a TV screen.
 
 ### The questions
 
-- **52,698 questions:** General knowledge, British culture, history, geography, science and nature, sport, film and TV, music, food and drink, arts and literature, and words.
+- **52,669 questions:** General knowledge, British culture, history, geography, science and nature, sport, film and TV, music, food and drink, arts and literature, and words.
 - **Checked facts:** Hand-written questions, plus facts drawn from open data that only go in when two separate sources agree.
 - **Picture rounds:** Flags, country outlines, famous landmarks and emoji puzzles, all drawn by the app.
 - **Music rounds:** Name the tune: out-of-copyright melodies played by the app's own instrument, plus music trivia.
